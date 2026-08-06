@@ -17,4 +17,4 @@ for growing businesses.
 - Google AI Essentials (2026)
 
 📧 aoluwabunmilofe@yahoo.com
-🔗 [LinkedIn]([your-linkedin-url](https://www.linkedin.com/in/olubunmi-akinola-acicrm-ch-scm-cpgd-crm-mmba/)
+🔗 [LinkedIn]((https://www.linkedin.com/in/olubunmi-akinola-acicrm-ch-scm-cpgd-crm-mmba/)]
